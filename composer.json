@@ -1,0 +1,22 @@
+{
+  "name": "amadare/myblog",
+  "description": "description",
+  "minimum-stability": "stable",
+  "license": "proprietary",
+  "authors": [
+    {
+      "name": "amadare",
+      "email": "email@example.com"
+    }
+  ],
+  "require": {
+    "nikic/fast-route": "v1.3.0",
+    "propel/propel": "~2.0@beta",
+    "s-mcdonald/phpjson": "2.1.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "MyBlog\\": "src/"
+    }
+  }
+}
